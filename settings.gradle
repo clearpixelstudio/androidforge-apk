@@ -1,2 +1,5 @@
-rootProject.name = "ShopIndia"
+pluginManagement {
+    repositories { google(); mavenCentral(); gradlePluginPortal() }
+}
+rootProject.name = "androidforge-apk"
 include ':app'

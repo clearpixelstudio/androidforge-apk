@@ -47,11 +47,11 @@ jobs:
           mkdir -p app/keystore
           keytool -genkeypair \
             -keystore app/keystore/release.jks \
-            -storepass Tangir@632541123 \
-            -keypass Tangir@632541123 \
-            -alias Shopindia \
+            -storepass android123 \
+            -keypass android123 \
+            -alias myapp \
             -keyalg RSA -keysize 2048 -validity 10000 \
-            -dname "CN=Shop India, OU=Android, O=App, L=City, S=State, C=IN" 2>/dev/null
+            -dname "CN=Testing, OU=Android, O=App, L=City, S=State, C=IN" 2>/dev/null
           echo "Keystore created at app/keystore/release.jks"
           ls -la app/keystore/
 
